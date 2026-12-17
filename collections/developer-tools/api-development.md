@@ -96,21 +96,21 @@ Teams that want a shared, graphical place to keep API requests and are comfortab
 - Official Website: https://insomnia.rest/
 - Category: API Development and Testing
 - Type: Desktop application
-- Pricing: Freemium
-- License: Apache-2.0 for the desktop client; the paid sync service is proprietary
+- Pricing: Free Essentials plan; paid tiers for additional team and enterprise features
+- License: Apache-2.0 for the open-source desktop client. Hosted services are separate from the client license.
 - Platforms: Windows, macOS, Linux
 - Documentation: https://developer.konghq.com/insomnia/
 
 ### Description
 
-Insomnia is Kong's desktop client for HTTP, GraphQL, WebSockets, and gRPC. The desktop application is published under the Apache License 2.0. Local scratch-pad use does not require an account. Cloud sync and some collaboration features are paid services, and the server-side sync software is not part of the Apache-2.0 client.
+Insomnia is Kong's desktop client for HTTP, GraphQL, WebSockets, and gRPC. The desktop application is published under the Apache License 2.0. Local scratch-pad use does not require an account. The free plan includes cloud and local projects; paid plans add team and enterprise features.
 
 ### Key Features
 
 - Request collections for several API styles, including GraphQL and gRPC
 - Local use without an account through the scratch pad
 - Optional Git or cloud storage for projects
-- Open-source desktop client with a separate paid sync service
+- Cloud project synchronization is available on the free plan
 
 ### Best For
 
@@ -118,7 +118,7 @@ Developers who want an open-source desktop API client and the option to keep som
 
 ### Last Verified
 
-2026-12-03
+2026-12-16
 
 ## Bruno
 
