@@ -56,7 +56,7 @@ GitHub CLI, the `gh` command, works with GitHub pull requests, issues, and relea
 
 ### Best For
 
-Developers who already use GitHub and want pull requests in the same place as their Git commands.
+People who already use GitHub and want to list issues or check pull requests without opening a browser. Use `git` for commits and branches, and `gh` for work on GitHub.
 
 ### Last Verified
 
